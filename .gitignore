@@ -1,0 +1,16 @@
+state/
+config/openclaw.json
+.env
+node_modules/
+.openclaw/
+state/
+config/openclaw.json
+.env
+node_modules/
+*.bak*
+config/
+config/
+state/
+*.bak*
+.env
+node_modules/
